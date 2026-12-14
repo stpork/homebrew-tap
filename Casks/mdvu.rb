@@ -1,6 +1,6 @@
 cask "mdvu" do
-  version "0.6.0"
-  sha256 "608aad0c6fbe6a463c32eac27a2261e782ad0a8f7d1298b1341aa6d1c01974fc"
+  version "0.6.1"
+  sha256 "6a4e51f6cf4a5a59629a993b9663430a7de932772b7454a414307cd18227beee"
 
   url "https://github.com/stpork/mdvu/releases/download/v#{version}/mdvu-#{version}-macos-universal.zip"
   name "mdvu"
