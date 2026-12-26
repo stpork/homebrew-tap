@@ -1,6 +1,6 @@
 cask "mdvu" do
-  version "0.6.1"
-  sha256 "6a4e51f6cf4a5a59629a993b9663430a7de932772b7454a414307cd18227beee"
+  version "0.7.0"
+  sha256 "357471226c2218f437709c9e75a1bee326b304686e046cbcfcb19812d378aaea"
 
   url "https://github.com/stpork/mdvu/releases/download/v#{version}/mdvu-#{version}-macos-universal.zip"
   name "mdvu"
@@ -13,8 +13,8 @@ cask "mdvu" do
   binary "#{appdir}/mdvu.app/Contents/MacOS/mdvu", target: "mdvu"
 
   zap trash: [
-    "~/Library/Caches/com.mdvu.viewer",
-    "~/Library/Preferences/com.mdvu.viewer.plist",
-    "~/Library/Saved Application State/com.mdvu.viewer.savedState",
+    "~/Library/Caches/com.st.mdvu",
+    "~/Library/Preferences/com.st.mdvu.plist",
+    "~/Library/Saved Application State/com.st.mdvu.savedState",
   ]
 end
